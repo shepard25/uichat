@@ -6,3 +6,6 @@ Very simple chat for your LLM
 ## Run
 - npm install
 - npm run dev
+
+
+### Vibecoded with Claude
