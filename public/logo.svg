@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc"
+     viewBox="0 0 64 64" width="256" height="256">
+    <title id="title">AI Chat Icon</title>
+    <desc id="desc">Rounded gradient square with a chat bubble, typing dots and an AI spark</desc>
+    <defs>
+        <!-- Настраиваемые цвета через CSS-переменные -->
+        <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="var(--ai-grad-start, #6E56CF)"/>
+            <stop offset="100%" stop-color="var(--ai-grad-end, #22D3EE)"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Фон -->
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#grad)"/>
+
+    <!-- Большое облачко чата -->
+    <g fill="var(--ai-fg, #FFFFFF)">
+        <rect x="12" y="14" width="40" height="26" rx="8" opacity="0.96"/>
+        <!-- Хвостик -->
+        <path d="M24 40 L20 49 L31 40 Z" opacity="0.96"/>
+
+        <!-- Три точки-«печатает» -->
+        <circle cx="24" cy="27" r="2.4" opacity="0.90"/>
+        <circle cx="32" cy="27" r="2.4" opacity="0.90"/>
+        <circle cx="40" cy="27" r="2.4" opacity="0.90"/>
+
+        <!-- Искра AI -->
+        <path d="M0,-5 L2,-2 L5,0 L2,2 L0,5 L-2,2 L-5,0 L-2,-2 Z"
+              transform="translate(47,14)" opacity="0.95"/>
+    </g>
+
+    <!-- Лёгкие «нейро-контакты» снизу -->
+    <g fill="none" stroke="var(--ai-wire, rgba(255,255,255,0.9))" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+        <path d="M18 50 H28"/>
+        <path d="M36 50 H46"/>
+        <circle cx="32" cy="50" r="3"/>
+    </g>
+</svg>
